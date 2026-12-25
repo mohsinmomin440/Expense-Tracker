@@ -154,3 +154,10 @@ ExpenseFlow is strictly **offline-first**:
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Contributors
+
+- [Mohsinali Momin](https://github.com/mohsinmomin440)
+- [Claude](https://github.com/claude)
+
+Built with [Claude Code](https://claude.com/claude-code).
